@@ -1,4 +1,4 @@
-FROM node:16.16.0
+FROM node:26.15.1
 WORKDIR /app
 
 COPY package.json yarn.lock ./
